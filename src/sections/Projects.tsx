@@ -150,16 +150,16 @@ const Projects = () => {
                 transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
                 className="relative bg-black/80 border border-white/10 w-full h-full max-w-7xl overflow-hidden flex flex-col rounded-2xl shadow-2xl"
               >
-                <div className="absolute top-0 right-0 z-50 p-4">
+                <div className="absolute top-0 right-0 z-[100] p-4 md:p-8">
                   <button
                     onClick={() => setSelectedId(null)}
-                    className="text-white/40 hover:text-white transition-all p-3 border border-white/10 bg-black/50 backdrop-blur-md group rounded-full"
+                    className="text-white/40 hover:text-white transition-all p-3 border border-white/10 bg-black/50 backdrop-blur-md group rounded-full shadow-2xl cursor-pointer"
                   >
                     <X className="w-5 h-5 group-hover:rotate-90 transition-transform" />
                   </button>
                 </div>
 
-                <div className="flex-1 overflow-y-auto custom-scrollbar p-6 md:p-16 relative z-[60]">
+                <div className="flex-1 overflow-y-auto custom-scrollbar p-6 md:p-16 pt-24 relative z-[60]">
                   <div className="max-w-4xl mx-auto space-y-12">
                     <div>
                       <div className="text-[10px] font-mono tracking-[0.5em] text-white/30 uppercase mb-4">
